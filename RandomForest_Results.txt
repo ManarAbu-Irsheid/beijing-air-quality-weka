@@ -1,0 +1,55 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.RandomForest -P 100 -I 100 -num-slots 1 -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     Beijing_AirQuality_for_WEKA-weka.filters.unsupervised.attribute.Remove-R1-weka.filters.unsupervised.attribute.AddExpression-Eifelse(a5>75,1,0)-NPM25_Level-weka.filters.unsupervised.attribute.NumericToNominal-Rlast-weka.filters.unsupervised.attribute.RenameNominalValues-Rlast-N0:Low,1:High-weka.filters.unsupervised.attribute.Remove-R5
+Instances:    140256
+Attributes:   12
+              year
+              month
+              day
+              hour
+              TEMP
+              PRES
+              DEWP
+              RAIN
+              wd
+              WSPM
+              station
+              PM25_Level
+Test mode:    10-fold cross-validation
+
+=== Classifier model (full training set) ===
+
+RandomForest
+
+Bagging with 100 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1 -do-not-check-capabilities
+
+Time taken to build model: 55.64 seconds
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances      124654               88.8761 %
+Incorrectly Classified Instances     15602               11.1239 %
+Kappa statistic                          0.7556
+Mean absolute error                      0.2158
+Root mean squared error                  0.2975
+Relative absolute error                 46.7113 %
+Root relative squared error             61.9041 %
+Total Number of Instances           140256     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.932    0.187    0.898      0.932    0.914      0.757    0.951     0.970     Low
+                 0.813    0.068    0.872      0.813    0.841      0.757    0.951     0.919     High
+Weighted Avg.    0.889    0.144    0.888      0.889    0.888      0.757    0.951     0.952     
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 83385  6083 |     a = Low
+  9519 41269 |     b = High
+
