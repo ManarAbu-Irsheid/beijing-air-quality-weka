@@ -1,0 +1,428 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.J48 -C 0.25 -M 500
+Relation:     Beijing_AirQuality_for_WEKA-weka.filters.unsupervised.attribute.Remove-R1-weka.filters.unsupervised.attribute.AddExpression-Eifelse(a5>75,1,0)-NPM25_Level-weka.filters.unsupervised.attribute.NumericToNominal-Rlast-weka.filters.unsupervised.attribute.RenameNominalValues-Rlast-N0:Low,1:High-weka.filters.unsupervised.attribute.Remove-R5
+Instances:    140256
+Attributes:   12
+              year
+              month
+              day
+              hour
+              TEMP
+              PRES
+              DEWP
+              RAIN
+              wd
+              WSPM
+              station
+              PM25_Level
+Test mode:    10-fold cross-validation
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+DEWP <= -14.2
+|   WSPM <= 1.8
+|   |   DEWP <= -18: Low (3674.0/408.0)
+|   |   DEWP > -18
+|   |   |   month <= 1
+|   |   |   |   day <= 19: Low (1036.0/398.0)
+|   |   |   |   day > 19: High (626.0/258.0)
+|   |   |   month > 1: Low (3142.0/672.0)
+|   WSPM > 1.8: Low (12784.0/422.0)
+DEWP > -14.2
+|   month <= 3
+|   |   DEWP <= -10
+|   |   |   TEMP <= 0.075: High (2047.0/732.0)
+|   |   |   TEMP > 0.075
+|   |   |   |   day <= 23
+|   |   |   |   |   WSPM <= 3
+|   |   |   |   |   |   hour <= 8: Low (647.0/114.0)
+|   |   |   |   |   |   hour > 8
+|   |   |   |   |   |   |   DEWP <= -11.5: Low (1228.0/449.0)
+|   |   |   |   |   |   |   DEWP > -11.5: High (555.0/215.0)
+|   |   |   |   |   WSPM > 3: Low (605.0/87.0)
+|   |   |   |   day > 23: Low (889.0/67.0)
+|   |   DEWP > -10
+|   |   |   day <= 17: High (6830.0/828.0)
+|   |   |   day > 17
+|   |   |   |   DEWP <= -1.2
+|   |   |   |   |   month <= 2
+|   |   |   |   |   |   day <= 25: High (1462.0/204.0)
+|   |   |   |   |   |   day > 25
+|   |   |   |   |   |   |   month <= 1: High (524.0/138.0)
+|   |   |   |   |   |   |   month > 1: Low (507.0/128.0)
+|   |   |   |   |   month > 2
+|   |   |   |   |   |   day <= 20: Low (760.0/126.0)
+|   |   |   |   |   |   day > 20
+|   |   |   |   |   |   |   day <= 27: High (862.0/340.0)
+|   |   |   |   |   |   |   day > 27: Low (594.0/130.0)
+|   |   |   |   DEWP > -1.2: High (2065.0/420.0)
+|   month > 3
+|   |   DEWP <= 21.3
+|   |   |   month <= 10
+|   |   |   |   DEWP <= 0.1: Low (10270.0/753.0)
+|   |   |   |   DEWP > 0.1
+|   |   |   |   |   month <= 4
+|   |   |   |   |   |   DEWP <= 4.7
+|   |   |   |   |   |   |   year <= 2013: High (617.0/226.0)
+|   |   |   |   |   |   |   year > 2013
+|   |   |   |   |   |   |   |   day <= 13
+|   |   |   |   |   |   |   |   |   day <= 6: Low (520.0/161.0)
+|   |   |   |   |   |   |   |   |   day > 6: High (527.0/150.0)
+|   |   |   |   |   |   |   |   day > 13: Low (1055.0/320.0)
+|   |   |   |   |   |   DEWP > 4.7
+|   |   |   |   |   |   |   day <= 25: High (2049.0/343.0)
+|   |   |   |   |   |   |   day > 25
+|   |   |   |   |   |   |   |   day <= 28: Low (673.0/309.0)
+|   |   |   |   |   |   |   |   day > 28: High (532.0/91.0)
+|   |   |   |   |   month > 4
+|   |   |   |   |   |   month <= 9
+|   |   |   |   |   |   |   DEWP <= 16.6
+|   |   |   |   |   |   |   |   month <= 5
+|   |   |   |   |   |   |   |   |   DEWP <= 9.9
+|   |   |   |   |   |   |   |   |   |   year <= 2013
+|   |   |   |   |   |   |   |   |   |   |   day <= 13: High (639.0/313.0)
+|   |   |   |   |   |   |   |   |   |   |   day > 13: Low (671.0/121.0)
+|   |   |   |   |   |   |   |   |   |   year > 2013: Low (4127.0/381.0)
+|   |   |   |   |   |   |   |   |   DEWP > 9.9
+|   |   |   |   |   |   |   |   |   |   TEMP <= 17.725: Low (676.0/180.0)
+|   |   |   |   |   |   |   |   |   |   TEMP > 17.725
+|   |   |   |   |   |   |   |   |   |   |   DEWP <= 13.6
+|   |   |   |   |   |   |   |   |   |   |   |   year <= 2013: High (553.0/180.0)
+|   |   |   |   |   |   |   |   |   |   |   |   year > 2013
+|   |   |   |   |   |   |   |   |   |   |   |   |   hour <= 14: High (801.0/366.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   hour > 14: Low (510.0/138.0)
+|   |   |   |   |   |   |   |   |   |   |   DEWP > 13.6: High (1321.0/305.0)
+|   |   |   |   |   |   |   |   month > 5
+|   |   |   |   |   |   |   |   |   month <= 8: Low (12115.0/1096.0)
+|   |   |   |   |   |   |   |   |   month > 8
+|   |   |   |   |   |   |   |   |   |   day <= 10: Low (2385.0/83.0)
+|   |   |   |   |   |   |   |   |   |   day > 10
+|   |   |   |   |   |   |   |   |   |   |   year <= 2015
+|   |   |   |   |   |   |   |   |   |   |   |   DEWP <= 14.1: Low (2974.0/555.0)
+|   |   |   |   |   |   |   |   |   |   |   |   DEWP > 14.1
+|   |   |   |   |   |   |   |   |   |   |   |   |   day <= 22: High (871.0/351.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   day > 22: Low (604.0/252.0)
+|   |   |   |   |   |   |   |   |   |   |   year > 2015: Low (1082.0/248.0)
+|   |   |   |   |   |   |   DEWP > 16.6
+|   |   |   |   |   |   |   |   month <= 6
+|   |   |   |   |   |   |   |   |   day <= 9: High (989.0/232.0)
+|   |   |   |   |   |   |   |   |   day > 9
+|   |   |   |   |   |   |   |   |   |   DEWP <= 19.8
+|   |   |   |   |   |   |   |   |   |   |   TEMP <= 21.55: Low (1069.0/298.0)
+|   |   |   |   |   |   |   |   |   |   |   TEMP > 21.55
+|   |   |   |   |   |   |   |   |   |   |   |   year <= 2014: Low (1271.0/511.0)
+|   |   |   |   |   |   |   |   |   |   |   |   year > 2014: High (894.0/323.0)
+|   |   |   |   |   |   |   |   |   |   DEWP > 19.8: High (820.0/205.0)
+|   |   |   |   |   |   |   |   month > 6
+|   |   |   |   |   |   |   |   |   month <= 8
+|   |   |   |   |   |   |   |   |   |   TEMP <= 22.55: Low (2211.0/236.0)
+|   |   |   |   |   |   |   |   |   |   TEMP > 22.55
+|   |   |   |   |   |   |   |   |   |   |   DEWP <= 17.7: Low (1411.0/199.0)
+|   |   |   |   |   |   |   |   |   |   |   DEWP > 17.7
+|   |   |   |   |   |   |   |   |   |   |   |   year <= 2013: Low (1571.0/315.0)
+|   |   |   |   |   |   |   |   |   |   |   |   year > 2013
+|   |   |   |   |   |   |   |   |   |   |   |   |   year <= 2014
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   DEWP <= 20: Low (989.0/407.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   DEWP > 20: High (506.0/155.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   year > 2014
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   day <= 7: High (538.0/247.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   day > 7: Low (2774.0/606.0)
+|   |   |   |   |   |   |   |   |   month > 8
+|   |   |   |   |   |   |   |   |   |   day <= 5: Low (923.0/247.0)
+|   |   |   |   |   |   |   |   |   |   day > 5
+|   |   |   |   |   |   |   |   |   |   |   DEWP <= 18.3
+|   |   |   |   |   |   |   |   |   |   |   |   year <= 2015: High (1027.0/377.0)
+|   |   |   |   |   |   |   |   |   |   |   |   year > 2015: Low (584.0/221.0)
+|   |   |   |   |   |   |   |   |   |   |   DEWP > 18.3: High (837.0/98.0)
+|   |   |   |   |   |   month > 9
+|   |   |   |   |   |   |   DEWP <= 9.3
+|   |   |   |   |   |   |   |   day <= 27
+|   |   |   |   |   |   |   |   |   year <= 2014
+|   |   |   |   |   |   |   |   |   |   day <= 16: Low (1099.0/167.0)
+|   |   |   |   |   |   |   |   |   |   day > 16
+|   |   |   |   |   |   |   |   |   |   |   DEWP <= 4.5: Low (561.0/251.0)
+|   |   |   |   |   |   |   |   |   |   |   DEWP > 4.5: High (545.0/48.0)
+|   |   |   |   |   |   |   |   |   year > 2014: Low (2306.0/331.0)
+|   |   |   |   |   |   |   |   day > 27: High (600.0/131.0)
+|   |   |   |   |   |   |   DEWP > 9.3
+|   |   |   |   |   |   |   |   day <= 8
+|   |   |   |   |   |   |   |   |   DEWP <= 12.8: Low (908.0/379.0)
+|   |   |   |   |   |   |   |   |   DEWP > 12.8: High (1067.0/289.0)
+|   |   |   |   |   |   |   |   day > 8: High (1997.0/324.0)
+|   |   |   month > 10
+|   |   |   |   DEWP <= -7.5
+|   |   |   |   |   TEMP <= 1.34
+|   |   |   |   |   |   month <= 11: Low (767.0/254.0)
+|   |   |   |   |   |   month > 11
+|   |   |   |   |   |   |   day <= 13: Low (856.0/341.0)
+|   |   |   |   |   |   |   day > 13: High (1920.0/762.0)
+|   |   |   |   |   TEMP > 1.34: Low (3702.0/528.0)
+|   |   |   |   DEWP > -7.5
+|   |   |   |   |   month <= 11
+|   |   |   |   |   |   DEWP <= 1.9
+|   |   |   |   |   |   |   day <= 22
+|   |   |   |   |   |   |   |   DEWP <= -2.5: Low (2079.0/566.0)
+|   |   |   |   |   |   |   |   DEWP > -2.5
+|   |   |   |   |   |   |   |   |   PRES <= 1016.25: High (870.0/223.0)
+|   |   |   |   |   |   |   |   |   PRES > 1016.25: Low (1543.0/574.0)
+|   |   |   |   |   |   |   day > 22: High (1237.0/252.0)
+|   |   |   |   |   |   DEWP > 1.9: High (1978.0/309.0)
+|   |   |   |   |   month > 11: High (2845.0/239.0)
+|   |   DEWP > 21.3
+|   |   |   RAIN <= 0
+|   |   |   |   year <= 2015: High (5211.0/1631.0)
+|   |   |   |   year > 2015
+|   |   |   |   |   DEWP <= 24: Low (1792.0/523.0)
+|   |   |   |   |   DEWP > 24: High (692.0/172.0)
+|   |   |   RAIN > 0: Low (858.0/259.0)
+
+Number of Leaves  : 	79
+
+Size of the tree : 	157
+
+
+Time taken to build model: 3.71 seconds
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances      113228               80.7295 %
+Incorrectly Classified Instances     27028               19.2705 %
+Kappa statistic                          0.5782
+Mean absolute error                      0.2812
+Root mean squared error                  0.376 
+Relative absolute error                 60.8654 %
+Root relative squared error             78.239  %
+Total Number of Instances           140256     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.864    0.292    0.839      0.864    0.851      0.579    0.858     0.902     Low
+                 0.708    0.136    0.747      0.708    0.727      0.579    0.858     0.770     High
+Weighted Avg.    0.807    0.236    0.806      0.807    0.806      0.579    0.858     0.854     
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 77263 12205 |     a = Low
+ 14823 35965 |     b = High
+
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.J48 -C 0.25 -M 500
+Relation:     Beijing_AirQuality_for_WEKA-weka.filters.unsupervised.attribute.Remove-R1-weka.filters.unsupervised.attribute.AddExpression-Eifelse(a5>75,1,0)-NPM25_Level-weka.filters.unsupervised.attribute.NumericToNominal-Rlast-weka.filters.unsupervised.attribute.RenameNominalValues-Rlast-N0:Low,1:High-weka.filters.unsupervised.attribute.Remove-R5
+Instances:    140256
+Attributes:   12
+              year
+              month
+              day
+              hour
+              TEMP
+              PRES
+              DEWP
+              RAIN
+              wd
+              WSPM
+              station
+              PM25_Level
+Test mode:    10-fold cross-validation
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+DEWP <= -14.2
+|   WSPM <= 1.8
+|   |   DEWP <= -18: Low (3674.0/408.0)
+|   |   DEWP > -18
+|   |   |   month <= 1
+|   |   |   |   day <= 19: Low (1036.0/398.0)
+|   |   |   |   day > 19: High (626.0/258.0)
+|   |   |   month > 1: Low (3142.0/672.0)
+|   WSPM > 1.8: Low (12784.0/422.0)
+DEWP > -14.2
+|   month <= 3
+|   |   DEWP <= -10
+|   |   |   TEMP <= 0.075: High (2047.0/732.0)
+|   |   |   TEMP > 0.075
+|   |   |   |   day <= 23
+|   |   |   |   |   WSPM <= 3
+|   |   |   |   |   |   hour <= 8: Low (647.0/114.0)
+|   |   |   |   |   |   hour > 8
+|   |   |   |   |   |   |   DEWP <= -11.5: Low (1228.0/449.0)
+|   |   |   |   |   |   |   DEWP > -11.5: High (555.0/215.0)
+|   |   |   |   |   WSPM > 3: Low (605.0/87.0)
+|   |   |   |   day > 23: Low (889.0/67.0)
+|   |   DEWP > -10
+|   |   |   day <= 17: High (6830.0/828.0)
+|   |   |   day > 17
+|   |   |   |   DEWP <= -1.2
+|   |   |   |   |   month <= 2
+|   |   |   |   |   |   day <= 25: High (1462.0/204.0)
+|   |   |   |   |   |   day > 25
+|   |   |   |   |   |   |   month <= 1: High (524.0/138.0)
+|   |   |   |   |   |   |   month > 1: Low (507.0/128.0)
+|   |   |   |   |   month > 2
+|   |   |   |   |   |   day <= 20: Low (760.0/126.0)
+|   |   |   |   |   |   day > 20
+|   |   |   |   |   |   |   day <= 27: High (862.0/340.0)
+|   |   |   |   |   |   |   day > 27: Low (594.0/130.0)
+|   |   |   |   DEWP > -1.2: High (2065.0/420.0)
+|   month > 3
+|   |   DEWP <= 21.3
+|   |   |   month <= 10
+|   |   |   |   DEWP <= 0.1: Low (10270.0/753.0)
+|   |   |   |   DEWP > 0.1
+|   |   |   |   |   month <= 4
+|   |   |   |   |   |   DEWP <= 4.7
+|   |   |   |   |   |   |   year <= 2013: High (617.0/226.0)
+|   |   |   |   |   |   |   year > 2013
+|   |   |   |   |   |   |   |   day <= 13
+|   |   |   |   |   |   |   |   |   day <= 6: Low (520.0/161.0)
+|   |   |   |   |   |   |   |   |   day > 6: High (527.0/150.0)
+|   |   |   |   |   |   |   |   day > 13: Low (1055.0/320.0)
+|   |   |   |   |   |   DEWP > 4.7
+|   |   |   |   |   |   |   day <= 25: High (2049.0/343.0)
+|   |   |   |   |   |   |   day > 25
+|   |   |   |   |   |   |   |   day <= 28: Low (673.0/309.0)
+|   |   |   |   |   |   |   |   day > 28: High (532.0/91.0)
+|   |   |   |   |   month > 4
+|   |   |   |   |   |   month <= 9
+|   |   |   |   |   |   |   DEWP <= 16.6
+|   |   |   |   |   |   |   |   month <= 5
+|   |   |   |   |   |   |   |   |   DEWP <= 9.9
+|   |   |   |   |   |   |   |   |   |   year <= 2013
+|   |   |   |   |   |   |   |   |   |   |   day <= 13: High (639.0/313.0)
+|   |   |   |   |   |   |   |   |   |   |   day > 13: Low (671.0/121.0)
+|   |   |   |   |   |   |   |   |   |   year > 2013: Low (4127.0/381.0)
+|   |   |   |   |   |   |   |   |   DEWP > 9.9
+|   |   |   |   |   |   |   |   |   |   TEMP <= 17.725: Low (676.0/180.0)
+|   |   |   |   |   |   |   |   |   |   TEMP > 17.725
+|   |   |   |   |   |   |   |   |   |   |   DEWP <= 13.6
+|   |   |   |   |   |   |   |   |   |   |   |   year <= 2013: High (553.0/180.0)
+|   |   |   |   |   |   |   |   |   |   |   |   year > 2013
+|   |   |   |   |   |   |   |   |   |   |   |   |   hour <= 14: High (801.0/366.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   hour > 14: Low (510.0/138.0)
+|   |   |   |   |   |   |   |   |   |   |   DEWP > 13.6: High (1321.0/305.0)
+|   |   |   |   |   |   |   |   month > 5
+|   |   |   |   |   |   |   |   |   month <= 8: Low (12115.0/1096.0)
+|   |   |   |   |   |   |   |   |   month > 8
+|   |   |   |   |   |   |   |   |   |   day <= 10: Low (2385.0/83.0)
+|   |   |   |   |   |   |   |   |   |   day > 10
+|   |   |   |   |   |   |   |   |   |   |   year <= 2015
+|   |   |   |   |   |   |   |   |   |   |   |   DEWP <= 14.1: Low (2974.0/555.0)
+|   |   |   |   |   |   |   |   |   |   |   |   DEWP > 14.1
+|   |   |   |   |   |   |   |   |   |   |   |   |   day <= 22: High (871.0/351.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   day > 22: Low (604.0/252.0)
+|   |   |   |   |   |   |   |   |   |   |   year > 2015: Low (1082.0/248.0)
+|   |   |   |   |   |   |   DEWP > 16.6
+|   |   |   |   |   |   |   |   month <= 6
+|   |   |   |   |   |   |   |   |   day <= 9: High (989.0/232.0)
+|   |   |   |   |   |   |   |   |   day > 9
+|   |   |   |   |   |   |   |   |   |   DEWP <= 19.8
+|   |   |   |   |   |   |   |   |   |   |   TEMP <= 21.55: Low (1069.0/298.0)
+|   |   |   |   |   |   |   |   |   |   |   TEMP > 21.55
+|   |   |   |   |   |   |   |   |   |   |   |   year <= 2014: Low (1271.0/511.0)
+|   |   |   |   |   |   |   |   |   |   |   |   year > 2014: High (894.0/323.0)
+|   |   |   |   |   |   |   |   |   |   DEWP > 19.8: High (820.0/205.0)
+|   |   |   |   |   |   |   |   month > 6
+|   |   |   |   |   |   |   |   |   month <= 8
+|   |   |   |   |   |   |   |   |   |   TEMP <= 22.55: Low (2211.0/236.0)
+|   |   |   |   |   |   |   |   |   |   TEMP > 22.55
+|   |   |   |   |   |   |   |   |   |   |   DEWP <= 17.7: Low (1411.0/199.0)
+|   |   |   |   |   |   |   |   |   |   |   DEWP > 17.7
+|   |   |   |   |   |   |   |   |   |   |   |   year <= 2013: Low (1571.0/315.0)
+|   |   |   |   |   |   |   |   |   |   |   |   year > 2013
+|   |   |   |   |   |   |   |   |   |   |   |   |   year <= 2014
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   DEWP <= 20: Low (989.0/407.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   DEWP > 20: High (506.0/155.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   year > 2014
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   day <= 7: High (538.0/247.0)
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   day > 7: Low (2774.0/606.0)
+|   |   |   |   |   |   |   |   |   month > 8
+|   |   |   |   |   |   |   |   |   |   day <= 5: Low (923.0/247.0)
+|   |   |   |   |   |   |   |   |   |   day > 5
+|   |   |   |   |   |   |   |   |   |   |   DEWP <= 18.3
+|   |   |   |   |   |   |   |   |   |   |   |   year <= 2015: High (1027.0/377.0)
+|   |   |   |   |   |   |   |   |   |   |   |   year > 2015: Low (584.0/221.0)
+|   |   |   |   |   |   |   |   |   |   |   DEWP > 18.3: High (837.0/98.0)
+|   |   |   |   |   |   month > 9
+|   |   |   |   |   |   |   DEWP <= 9.3
+|   |   |   |   |   |   |   |   day <= 27
+|   |   |   |   |   |   |   |   |   year <= 2014
+|   |   |   |   |   |   |   |   |   |   day <= 16: Low (1099.0/167.0)
+|   |   |   |   |   |   |   |   |   |   day > 16
+|   |   |   |   |   |   |   |   |   |   |   DEWP <= 4.5: Low (561.0/251.0)
+|   |   |   |   |   |   |   |   |   |   |   DEWP > 4.5: High (545.0/48.0)
+|   |   |   |   |   |   |   |   |   year > 2014: Low (2306.0/331.0)
+|   |   |   |   |   |   |   |   day > 27: High (600.0/131.0)
+|   |   |   |   |   |   |   DEWP > 9.3
+|   |   |   |   |   |   |   |   day <= 8
+|   |   |   |   |   |   |   |   |   DEWP <= 12.8: Low (908.0/379.0)
+|   |   |   |   |   |   |   |   |   DEWP > 12.8: High (1067.0/289.0)
+|   |   |   |   |   |   |   |   day > 8: High (1997.0/324.0)
+|   |   |   month > 10
+|   |   |   |   DEWP <= -7.5
+|   |   |   |   |   TEMP <= 1.34
+|   |   |   |   |   |   month <= 11: Low (767.0/254.0)
+|   |   |   |   |   |   month > 11
+|   |   |   |   |   |   |   day <= 13: Low (856.0/341.0)
+|   |   |   |   |   |   |   day > 13: High (1920.0/762.0)
+|   |   |   |   |   TEMP > 1.34: Low (3702.0/528.0)
+|   |   |   |   DEWP > -7.5
+|   |   |   |   |   month <= 11
+|   |   |   |   |   |   DEWP <= 1.9
+|   |   |   |   |   |   |   day <= 22
+|   |   |   |   |   |   |   |   DEWP <= -2.5: Low (2079.0/566.0)
+|   |   |   |   |   |   |   |   DEWP > -2.5
+|   |   |   |   |   |   |   |   |   PRES <= 1016.25: High (870.0/223.0)
+|   |   |   |   |   |   |   |   |   PRES > 1016.25: Low (1543.0/574.0)
+|   |   |   |   |   |   |   day > 22: High (1237.0/252.0)
+|   |   |   |   |   |   DEWP > 1.9: High (1978.0/309.0)
+|   |   |   |   |   month > 11: High (2845.0/239.0)
+|   |   DEWP > 21.3
+|   |   |   RAIN <= 0
+|   |   |   |   year <= 2015: High (5211.0/1631.0)
+|   |   |   |   year > 2015
+|   |   |   |   |   DEWP <= 24: Low (1792.0/523.0)
+|   |   |   |   |   DEWP > 24: High (692.0/172.0)
+|   |   |   RAIN > 0: Low (858.0/259.0)
+
+Number of Leaves  : 	79
+
+Size of the tree : 	157
+
+
+Time taken to build model: 3.71 seconds
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances      113228               80.7295 %
+Incorrectly Classified Instances     27028               19.2705 %
+Kappa statistic                          0.5782
+Mean absolute error                      0.2812
+Root mean squared error                  0.376 
+Relative absolute error                 60.8654 %
+Root relative squared error             78.239  %
+Total Number of Instances           140256     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.864    0.292    0.839      0.864    0.851      0.579    0.858     0.902     Low
+                 0.708    0.136    0.747      0.708    0.727      0.579    0.858     0.770     High
+Weighted Avg.    0.807    0.236    0.806      0.807    0.806      0.579    0.858     0.854     
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 77263 12205 |     a = Low
+ 14823 35965 |     b = High
+
